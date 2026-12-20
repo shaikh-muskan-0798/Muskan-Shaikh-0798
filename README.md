@@ -30,3 +30,7 @@ I am a B.Com student interested in Data Analytics.
 
 ### My Goal
 To become a skilled Data Analyst.
+## My Projects
+
+### Blinkit Sales Analysis – Tableau
+[View Project](https://github.com/muskan-shaikh-0798/Blinkit-Sales-Analysis-Tableau)
